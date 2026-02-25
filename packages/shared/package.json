@@ -1,0 +1,20 @@
+{
+  "name": "@soccer-live/shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -w -p tsconfig.json",
+    "lint": "echo \"no lint configured for shared yet\"",
+    "test": "echo \"no tests yet\""
+  },
+  "dependencies": {
+    "zod": "^3.23.0",
+    "pino": "^9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

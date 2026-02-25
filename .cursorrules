@@ -1,0 +1,16 @@
+You are building a production-grade real-time soccer analytics platform.
+
+Rules:
+- Favor simple, shippable increments; keep PR-sized changes.
+- Typescript services use Fastify, Zod validation, pino logging.
+- Shared event contract lives in packages/shared and is the single source of truth.
+- All services must be runnable via docker-compose locally.
+- Every new endpoint must have:
+  - input validation
+  - structured logging
+  - metrics instrumentation
+  - unit test if logic-heavy
+- Prefer Redis Streams for local event bus.
+- Postgres schema changes via migrations (Prisma/Drizzle).
+- Document assumptions in docs/ (architecture.md, api-contract.md).
+- Never invent external credentials; read config from env and .env.example.
